@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>🚀 Blast Off! A Space Adventure — Planets &amp; the Solar System for Kids</title>
+<meta name="description" content="A fun, interactive English course about the Sun, the planets and space, made for a 9-year-old ESL learner. Short stories, new words, fun facts and quizzes.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#080b1e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪐</text></svg>">
+<script>
+  /* set theme before first paint to avoid a flash */
+  (function () {
+    try {
+      var t = localStorage.getItem("space-course.theme");
+      document.documentElement.dataset.theme = (t === "light" || t === "dark") ? t : "dark";
+    } catch (e) { document.documentElement.dataset.theme = "dark"; }
+  })();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="stars" aria-hidden="true"></div>
+
+<header class="topbar">
+  <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">☰</button>
+  <span class="brand-badge" aria-hidden="true">🚀</span>
+  <div class="brand">
+    <span class="brand-title">Blast Off!</span>
+    <span class="brand-sub">Planets &amp; the Solar System · age 9 · English</span>
+  </div>
+  <div class="topbar-tools">
+    <span class="progress-pill" id="progressPill" aria-live="polite" title="Missions marked complete">0 / 12 done</span>
+    <button class="icon-btn theme-btn" id="themeBtn" type="button" aria-label="Switch to light theme" title="Switch theme">☀️</button>
+  </div>
+  <div class="progressbar" id="progressBar" role="progressbar" aria-label="Course progress" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0"><span></span></div>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Course sections">
+    <div class="search-wrap">
+      <span class="search-ico" aria-hidden="true">🔎</span>
+      <label class="sr-only" for="search">Find a word or a planet</label>
+      <input id="search" type="search" placeholder="Find a planet or a word…" autocomplete="off" spellcheck="false">
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+    </div>
+    <div class="nav-list" id="navList"></div>
+    <p class="nav-foot">Made for a 9-year-old 🧑‍🚀</p>
+  </nav>
+
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main id="content" class="content" tabindex="-1">
+    <div class="content-inner">
+      <article class="card">
+        <div class="section-head">
+          <div class="sec-emoji" id="sectionEmoji" aria-hidden="true">🚀</div>
+          <div class="sec-meta">
+            <p class="eyebrow" id="sectionGroup"></p>
+            <h1 id="sectionTitle"></h1>
+            <p class="sec-blurb" id="sectionBlurb"></p>
+          </div>
+        </div>
+        <div id="toggleWrap">
+          <label class="done-toggle">
+            <input type="checkbox" id="doneToggle">
+            <span class="done-text" id="doneText">⭐ I finished this mission</span>
+          </label>
+        </div>
+        <div class="prose" id="sectionBody"></div>
+        <div id="quizHost" hidden></div>
+        <nav class="pager" aria-label="Section navigation">
+          <button class="pager-btn" id="prevBtn" type="button">← Back</button>
+          <button class="pager-btn" id="nextBtn" type="button">Next mission →</button>
+        </nav>
+      </article>
+    </div>
+  </main>
+</div>
+
+<footer class="site-foot">
+  <p>🪐 <strong>Blast Off! A Space Adventure</strong> · a fun English course about space<br>
+  Made for young space explorers. Facts are from NASA's space science pages for kids.</p>
+</footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

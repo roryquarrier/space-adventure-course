@@ -1,0 +1,543 @@
+{
+ "_note": "Quiz bank. Keys are section ids. answer is a 0-based index into options.",
+ "mission-01": {
+  "title": "Mission 1 — The Sun",
+  "questions": [
+   {
+    "q": "What is the Sun?",
+    "options": [
+     "A planet",
+     "A star",
+     "A moon",
+     "A comet"
+    ],
+    "answer": 1,
+    "why": "The Sun is a star. It makes its own light."
+   },
+   {
+    "q": "Why is the Sun bright?",
+    "options": [
+     "It is a star",
+     "It is a planet",
+     "It has a tail",
+     "It is made of ice"
+    ],
+    "answer": 0,
+    "why": "A star makes its own light."
+   },
+   {
+    "q": "Why do we need the Sun?",
+    "options": [
+     "It gives us light and heat",
+     "It gives us water",
+     "It gives us rocks",
+     "It gives us moon light"
+    ],
+    "answer": 0,
+    "why": "The Sun gives us light and heat."
+   },
+   {
+    "q": "How long does Earth take to go around the Sun?",
+    "options": [
+     "One day",
+     "One week",
+     "One month",
+     "One year"
+    ],
+    "answer": 3,
+    "why": "Earth goes around the Sun in one year — 365 days."
+   },
+   {
+    "q": "Which one does the Sun NOT have?",
+    "options": [
+     "Heat",
+     "Light",
+     "Water",
+     "It is very hot"
+    ],
+    "answer": 2,
+    "why": "The Sun has no water — it is a ball of gas and heat."
+   }
+  ]
+ },
+ "mission-02": {
+  "title": "Mission 2 — Mercury",
+  "questions": [
+   {
+    "q": "Which planet is closest to the Sun?",
+    "options": [
+     "Mercury",
+     "Earth",
+     "Mars",
+     "Venus"
+    ],
+    "answer": 0,
+    "why": "Mercury is the first planet from the Sun."
+   },
+   {
+    "q": "Mercury is the ______ planet.",
+    "options": [
+     "biggest",
+     "smallest",
+     "hottest",
+     "coldest"
+    ],
+    "answer": 1,
+    "why": "Mercury is the smallest planet."
+   },
+   {
+    "q": "What is Mercury like in the day and at night?",
+    "options": [
+     "Hot in the day and hot at night",
+     "Cold in the day and cold at night",
+     "Hot in the day and cold at night",
+     "It has no day or night"
+    ],
+    "answer": 2,
+    "why": "Mercury has no air to hold the heat, so nights are very cold."
+   },
+   {
+    "q": "How long is one year on Mercury?",
+    "options": [
+     "88 days",
+     "365 days",
+     "24 hours",
+     "10 years"
+    ],
+    "answer": 0,
+    "why": "Mercury is very fast — one year is only 88 days."
+   },
+   {
+    "q": "How many moons does Mercury have?",
+    "options": [
+     "One",
+     "Two",
+     "Four",
+     "No moon"
+    ],
+    "answer": 3,
+    "why": "Mercury has no moons."
+   }
+  ]
+ },
+ "mission-03": {
+  "title": "Mission 3 — Venus",
+  "questions": [
+   {
+    "q": "Which planet is Venus?",
+    "options": [
+     "First from the Sun",
+     "Second from the Sun",
+     "Third from the Sun",
+     "Fourth from the Sun"
+    ],
+    "answer": 1,
+    "why": "Venus is the second planet from the Sun."
+   },
+   {
+    "q": "Why is Venus so hot?",
+    "options": [
+     "It is near the Sun",
+     "Hot clouds hold the heat in",
+     "It has fire on it",
+     "A storm never stops"
+    ],
+    "answer": 1,
+    "why": "The thick clouds work like a blanket and keep the heat in."
+   },
+   {
+    "q": "What colour does Venus look?",
+    "options": [
+     "Red",
+     "Blue and green",
+     "Yellow and white",
+     "Black"
+    ],
+    "answer": 2,
+    "why": "Venus looks bright yellow-white."
+   },
+   {
+    "q": "Which way does Venus spin?",
+    "options": [
+     "Backwards",
+     "The same as Earth",
+     "It does not spin",
+     "Up and down"
+    ],
+    "answer": 0,
+    "why": "Venus spins the other way — backwards!"
+   },
+   {
+    "q": "Which planet is the hottest of all?",
+    "options": [
+     "Mercury",
+     "Venus",
+     "Mars",
+     "Jupiter"
+    ],
+    "answer": 1,
+    "why": "Venus is hotter than Mercury, even though Mercury is closer to the Sun."
+   }
+  ]
+ },
+ "mission-04": {
+  "title": "Mission 4 — Earth",
+  "questions": [
+   {
+    "q": "Which planet is Earth?",
+    "options": [
+     "Second from the Sun",
+     "Third from the Sun",
+     "Fourth from the Sun",
+     "Fifth from the Sun"
+    ],
+    "answer": 1,
+    "why": "Earth is the third planet from the Sun."
+   },
+   {
+    "q": "What does Earth have that other planets do not?",
+    "options": [
+     "Rings",
+     "Water, air and life",
+     "Two moons",
+     "A big storm"
+    ],
+    "answer": 1,
+    "why": "Earth is the only planet we know with life."
+   },
+   {
+    "q": "Why do people call Earth the blue planet?",
+    "options": [
+     "It is cold",
+     "It has a lot of blue water",
+     "It has blue rocks",
+     "It is far away"
+    ],
+    "answer": 1,
+    "why": "The blue water makes Earth look blue from space."
+   },
+   {
+    "q": "How long is one day on Earth?",
+    "options": [
+     "12 hours",
+     "24 hours",
+     "88 days",
+     "365 days"
+    ],
+    "answer": 1,
+    "why": "Earth spins one time in 24 hours — one day."
+   },
+   {
+    "q": "How many moons does Earth have?",
+    "options": [
+     "One",
+     "Two",
+     "Three",
+     "No moon"
+    ],
+    "answer": 0,
+    "why": "Earth has one moon."
+   }
+  ]
+ },
+ "mission-05": {
+  "title": "Mission 5 — Mars",
+  "questions": [
+   {
+    "q": "Which planet is Mars?",
+    "options": [
+     "Third from the Sun",
+     "Fourth from the Sun",
+     "Fifth from the Sun",
+     "Sixth from the Sun"
+    ],
+    "answer": 1,
+    "why": "Mars is the fourth planet from the Sun."
+   },
+   {
+    "q": "Why is Mars red?",
+    "options": [
+     "It is very hot",
+     "It has red dust made of iron",
+     "It has red water",
+     "It has red clouds"
+    ],
+    "answer": 1,
+    "why": "Rusty iron dust makes Mars red."
+   },
+   {
+    "q": "What do we call the robots on Mars?",
+    "options": [
+     "Rockets",
+     "Rovers",
+     "Comets",
+     "Telescopes"
+    ],
+    "answer": 1,
+    "why": "The robots on Mars are called rovers."
+   },
+   {
+    "q": "What is the name of the tallest volcano on Mars?",
+    "options": [
+     "Olympus Mons",
+     "Titan",
+     "Europa",
+     "Phobos"
+    ],
+    "answer": 0,
+    "why": "Olympus Mons is the tallest volcano in the solar system."
+   },
+   {
+    "q": "How many moons does Mars have?",
+    "options": [
+     "One",
+     "Two",
+     "Four",
+     "No moon"
+    ],
+    "answer": 1,
+    "why": "Mars has two tiny moons — Phobos and Deimos."
+   }
+  ]
+ },
+ "mission-06": {
+  "title": "Mission 6 — Jupiter",
+  "questions": [
+   {
+    "q": "Which planet is Jupiter?",
+    "options": [
+     "Fourth from the Sun",
+     "Fifth from the Sun",
+     "Sixth from the Sun",
+     "Seventh from the Sun"
+    ],
+    "answer": 1,
+    "why": "Jupiter is the fifth planet from the Sun."
+   },
+   {
+    "q": "Why can nothing land on Jupiter?",
+    "options": [
+     "It is too hot",
+     "It is made of gas",
+     "It has rings",
+     "It is too small"
+    ],
+    "answer": 1,
+    "why": "Jupiter is made of gas, so a rocket would sink in."
+   },
+   {
+    "q": "Which planet is the biggest?",
+    "options": [
+     "Jupiter",
+     "Saturn",
+     "Earth",
+     "Mars"
+    ],
+    "answer": 0,
+    "why": "Jupiter is the biggest planet."
+   },
+   {
+    "q": "What is the Great Red Spot?",
+    "options": [
+     "A red moon",
+     "A giant storm",
+     "A red rock",
+     "A red desert"
+    ],
+    "answer": 1,
+    "why": "The Great Red Spot is a giant storm bigger than Earth."
+   },
+   {
+    "q": "About how many moons does Jupiter have?",
+    "options": [
+     "One",
+     "Two",
+     "More than 90",
+     "No moon"
+    ],
+    "answer": 2,
+    "why": "Scientists have found more than 90 moons."
+   }
+  ]
+ },
+ "mission-07": {
+  "title": "Mission 7 — Saturn",
+  "questions": [
+   {
+    "q": "Which planet is Saturn?",
+    "options": [
+     "Fifth from the Sun",
+     "Sixth from the Sun",
+     "Seventh from the Sun",
+     "Eighth from the Sun"
+    ],
+    "answer": 1,
+    "why": "Saturn is the sixth planet from the Sun."
+   },
+   {
+    "q": "What are Saturn's rings made of?",
+    "options": [
+     "Gas",
+     "Ice and rock",
+     "Red dust",
+     "Water"
+    ],
+    "answer": 1,
+    "why": "The rings are made of ice and rock."
+   },
+   {
+    "q": "What would happen to Saturn in a big swimming pool?",
+    "options": [
+     "It would sink",
+     "It would float",
+     "It would melt",
+     "Nothing"
+    ],
+    "answer": 1,
+    "why": "Saturn is lighter than water, so it would float."
+   },
+   {
+    "q": "What is Saturn's biggest moon called?",
+    "options": [
+     "Titan",
+     "Europa",
+     "Phobos",
+     "Io"
+    ],
+    "answer": 0,
+    "why": "Titan is Saturn's biggest moon."
+   },
+   {
+    "q": "Saturn is the ______ planet.",
+    "options": [
+     "biggest",
+     "second biggest",
+     "smallest",
+     "hottest"
+    ],
+    "answer": 1,
+    "why": "Saturn is smaller only than Jupiter."
+   }
+  ]
+ },
+ "mission-08": {
+  "title": "Mission 8 — Uranus and Neptune",
+  "questions": [
+   {
+    "q": "Which planets are Uranus and Neptune?",
+    "options": [
+     "First and second",
+     "Third and fourth",
+     "Fifth and sixth",
+     "Seventh and eighth"
+    ],
+    "answer": 3,
+    "why": "They are the two farthest planets from the Sun."
+   },
+   {
+    "q": "What do we call Uranus and Neptune?",
+    "options": [
+     "Rocky planets",
+     "Ice giants",
+     "Red planets",
+     "Gas stars"
+    ],
+    "answer": 1,
+    "why": "They are made of gas and ice, so we call them ice giants."
+   },
+   {
+    "q": "What is strange about Uranus?",
+    "options": [
+     "It spins on its side",
+     "It is very hot",
+     "It has no moon",
+     "It is red"
+    ],
+    "answer": 0,
+    "why": "Uranus rolls around like a ball."
+   },
+   {
+    "q": "Which planet is the windiest?",
+    "options": [
+     "Earth",
+     "Mars",
+     "Neptune",
+     "Venus"
+    ],
+    "answer": 2,
+    "why": "Neptune has the fastest winds we know."
+   },
+   {
+    "q": "What do we need to see Uranus and Neptune well?",
+    "options": [
+     "A big telescope",
+     "A fast rocket",
+     "A big mirror",
+     "A bright lamp"
+    ],
+    "answer": 0,
+    "why": "They are very far away, so we need a big telescope."
+   }
+  ]
+ },
+ "mission-09": {
+  "title": "Mission 9 — Moons, Asteroids and Comets",
+  "questions": [
+   {
+    "q": "What is a moon?",
+    "options": [
+     "A big star",
+     "A round thing that goes around a planet",
+     "A big rock with a tail",
+     "A small planet"
+    ],
+    "answer": 1,
+    "why": "A moon is a round thing that goes around a planet."
+   },
+   {
+    "q": "Where is the asteroid belt?",
+    "options": [
+     "Between Earth and Mars",
+     "Between Mars and Jupiter",
+     "Near the Sun",
+     "Past Neptune"
+    ],
+    "answer": 1,
+    "why": "The asteroid belt is between Mars and Jupiter."
+   },
+   {
+    "q": "What is a comet made of?",
+    "options": [
+     "Gas only",
+     "Ice, rock and dust",
+     "Fire",
+     "Water only"
+    ],
+    "answer": 1,
+    "why": "A comet is a ball of ice, rock and dust."
+   },
+   {
+    "q": "Which way does a comet's tail point?",
+    "options": [
+     "Towards the Sun",
+     "Away from the Sun",
+     "Up",
+     "Down"
+    ],
+    "answer": 1,
+    "why": "The tail always points away from the Sun."
+   },
+   {
+    "q": "What do we call a small rock burning up in our air?",
+    "options": [
+     "An asteroid",
+     "A comet",
+     "A shooting star",
+     "A moon"
+    ],
+    "answer": 2,
+    "why": "We call it a shooting star — it is not really a star."
+   }
+  ]
+ }
+}
